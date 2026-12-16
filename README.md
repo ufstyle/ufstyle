@@ -19,10 +19,8 @@
 
 | | module | scope | architecture | status | build | updated |
 |:-:|:--|:--|:--|:-:|:-:|:-:|
-| 🎯 | **fivem-cmd** | esp · skeleton · aimbot · trigger · vehicle info | external / user-mode | 🟢 `UNDETECTED` | `v1.0.9` | `2026-12-14` |
-| 🛡 | **fivem-hwid** | clean machine fingerprint & trace reset | standalone utility | 🟢 `OPERATIONAL` | `v2.3.1` | `2026-12-10` |
-| 🎮 | **multi-suite** | unified loader for all supported titles | external / user-mode | 🟢 `UNDETECTED` | `v1.0.9` | `2026-12-14` |
-| 🔓 | **account recovery** | manual case review & clean-environment setup | private service | 🟡 `LIMITED` | `—` | `on-demand` |
+| 🎯 | **Rob Run** | esp · skeleton · aimbot · trigger · vehicle info | external / user-mode | 🟢 `UNDETECTED` | `v1.0.9` | `2026-12-14` |
+| 🛡 | **Spoofer** | clean machine fingerprint & trace reset | standalone utility | 🟢 `OPERATIONAL` | `v2.3.1` | `2026-12-10` |
 
 <sub>สถานะอัปเดตตาม build ล่าสุด · ระบบจะล็อก loader อัตโนมัติทันทีเมื่อเกมมี patch ใหม่ จนกว่าจะตรวจ offset เสร็จ 100%</sub>
 
